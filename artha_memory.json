@@ -1,7 +1,7 @@
 {
   "version": "18.0",
   "created": "2026-08-08T17:11:37.419971",
-  "last_updated": "2026-11-30T10:21:57.012181",
+  "last_updated": "2026-12-01T17:55:39.649641",
   "total_picks": 52,
   "total_wins": 0,
   "total_losses": 0,
@@ -835,7 +835,6 @@
     "BEWLTD.NS",
     "BFINVEST.NS",
     "BFUTILITIE.NS",
-    "BGLOBAL.NS",
     "BGRENERGY.NS",
     "BHADORA.NS",
     "BHAGCHEM.NS",
@@ -899,6 +898,7 @@
     "BOMDYEING.NS",
     "BONDADA.NS",
     "BONFIG.NS",
+    "BONLON-RE.NS",
     "BONLON.NS",
     "BORANA.NS",
     "BOROLTD.NS",
@@ -977,7 +977,6 @@
     "CENTUM.NS",
     "CENTURYPLY.NS",
     "CERA.NS",
-    "CEREBRAINT.NS",
     "CESC.NS",
     "CEWATER.NS",
     "CFEL.NS",
@@ -1010,13 +1009,11 @@
     "CKKRETAIL.NS",
     "CLASSICEIL.NS",
     "CLAYCRAFT.NS",
-    "CLCIND.NS",
     "CLEAN.NS",
     "CLEANMAX.NS",
     "CLEDUCATE.NS",
     "CLSEL.NS",
     "CLSL.NS",
-    "CMICABLES.NS",
     "CMLL.NS",
     "CMNL.NS",
     "CMPDI.NS",
@@ -1233,7 +1230,6 @@
     "ECOSMOBLTY.NS",
     "EDELALTS.NS",
     "EDELWEISS.NS",
-    "EDUCOMP.NS",
     "EEPL.NS",
     "EFACTOR.NS",
     "EFCIL.NS",
@@ -2015,7 +2011,6 @@
     "LANDMARK.NS",
     "LANDSMILL.NS",
     "LAOPALA.NS",
-    "LASA.NS",
     "LASERPOWER.NS",
     "LATENTVIEW.NS",
     "LATTEYS.NS",
@@ -2299,7 +2294,6 @@
     "MYMUDRA.NS",
     "MYSORPETRO.NS",
     "NACLIND.NS",
-    "NAGAFERT.NS",
     "NAGREEKCAP.NS",
     "NAGREEKEXP.NS",
     "NAHARCAP.NS",
@@ -2599,7 +2593,6 @@
     "PRASOLCHEM.NS",
     "PRATHAM.NS",
     "PRAVEG.NS",
-    "PRAXIS-RE3.NS",
     "PRAXIS.NS",
     "PRECAM.NS",
     "PRECISION.NS",
@@ -2690,7 +2683,6 @@
     "RAJRILTD.NS",
     "RAJSREESUG.NS",
     "RAJTV.NS",
-    "RAJVIR.NS",
     "RALLIS.NS",
     "RAMANEWS.NS",
     "RAMAPHO.NS",
@@ -2910,7 +2902,6 @@
     "SDBL.NS",
     "SDREAMS.NS",
     "SEAMECLTD.NS",
-    "SECL.NS",
     "SECMARK.NS",
     "SECURKLOUD.NS",
     "SEDEMAC.NS",
@@ -2919,7 +2910,6 @@
     "SEKURITIND.NS",
     "SEL.NS",
     "SELLOWRAP.NS",
-    "SELMC.NS",
     "SEMAC.NS",
     "SENCO.NS",
     "SENORES.NS",
@@ -3051,7 +3041,6 @@
     "SJVN.NS",
     "SKFINDIA.NS",
     "SKFINDUS.NS",
-    "SKIL.NS",
     "SKIPPER.NS",
     "SKMEGGPROD.NS",
     "SKP.NS",
@@ -3422,7 +3411,6 @@
     "UNITECH.NS",
     "UNITEDPOLY.NS",
     "UNITEDTEA.NS",
-    "UNIVAFOODS.NS",
     "UNIVASTU.NS",
     "UNIVCABLES.NS",
     "UNIVPHOTO.NS",
@@ -3651,11 +3639,11 @@
     "ZYDUSLIFE.NS",
     "ZYDUSWELL.NS"
   ],
-  "nse_universe_updated_at": "2026-11-30T10:20:01.120191",
+  "nse_universe_updated_at": "2026-12-01T17:53:38.710714",
   "nse_source_counts": {
-    "mainboard": 2650,
-    "sme": 584,
-    "unique_total": 3233,
+    "mainboard": 2640,
+    "sme": 582,
+    "unique_total": 3221,
     "source": "NSE official equity masters"
   },
   "expired_signals": [
@@ -3926,17 +3914,17 @@
   },
   "ai_training_summary": {
     "status": "INSUFFICIENT_CLASS_BALANCE",
-    "samples": 298,
+    "samples": 324,
     "validation_auc": null,
-    "validation_samples": 58,
-    "fit_samples": 298,
-    "raw_samples": 298,
-    "purged_training_dates": 10,
+    "validation_samples": 60,
+    "fit_samples": 324,
+    "raw_samples": 324,
+    "purged_training_dates": 12,
     "training_samples": 0
   },
   "paper_account": {
     "starting_cash": 100000.0,
-    "cash": 78499.57,
+    "cash": 67938.48,
     "positions": {
       "ACE": {
         "ticker": "ACE",
@@ -3978,10 +3966,10 @@
         "remaining_shares": 9,
         "initial_risk_amount": 481.90636010742037,
         "realized_pnl": -12.02881636010742,
-        "bars_held": 1,
+        "bars_held": 2,
         "target1_hit": false,
-        "last_price": 1343.4000244140625,
-        "last_processed_date": "2026-11-30"
+        "last_price": 1356.800048828125,
+        "last_processed_date": "2026-12-01"
       },
       "BEML": {
         "ticker": "BEML",
@@ -4023,21 +4011,19 @@
         "remaining_shares": 4,
         "initial_risk_amount": 487.0119999999988,
         "realized_pnl": -9.301292,
-        "bars_held": 1,
+        "bars_held": 2,
         "target1_hit": false,
-        "last_price": 2370.800048828125,
-        "last_processed_date": "2026-11-30"
-      }
-    },
-    "pending_entries": [
-      {
+        "last_price": 2388.39990234375,
+        "last_processed_date": "2026-12-01"
+      },
+      "HAL": {
         "ticker": "HAL",
         "signal_date": "2026-11-30",
         "reference_close": 5274.2,
         "entry_trigger": null,
         "stop": 5067.13,
-        "target1": 5688.34,
-        "target2": 5895.41,
+        "target1": 5691.55,
+        "target2": 5899.69,
         "rr1": 2.0000000000000044,
         "rr2": 3.0000000000000044,
         "strategy": "BREAKOUT",
@@ -4067,9 +4053,20 @@
           "Outperforming NIFTY 60D",
           "Outperforming None 60D"
         ],
-        "status": "QUEUED_NEXT_SESSION"
+        "status": "QUEUED_NEXT_SESSION",
+        "entry_price": 5275.27,
+        "entry_date": "2026-12-01",
+        "shares": 2,
+        "remaining_shares": 2,
+        "initial_risk_amount": 416.27999999999884,
+        "realized_pnl": -10.55054,
+        "bars_held": 1,
+        "target1_hit": false,
+        "last_price": 5410.0,
+        "last_processed_date": "2026-12-01"
       }
-    ],
+    },
+    "pending_entries": [],
     "closed_trades": [
       {
         "ticker": "HINDOILEXP",
@@ -4631,6 +4628,12 @@
         "equity": 100073.37,
         "cash": 78499.57,
         "open_positions": 2
+      },
+      {
+        "date": "2026-12-01",
+        "equity": 100523.28,
+        "cash": 67938.48,
+        "open_positions": 3
       }
     ]
   }
