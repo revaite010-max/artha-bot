@@ -1,7 +1,7 @@
 {
   "version": "18.0",
   "created": "2026-08-08T17:11:37.419971",
-  "last_updated": "2026-12-01T17:55:39.649641",
+  "last_updated": "2026-12-02T23:10:22.375609",
   "total_picks": 52,
   "total_wins": 0,
   "total_losses": 0,
@@ -1363,6 +1363,7 @@
     "FOCE.NS",
     "FOCUS.NS",
     "FONEBOX.NS",
+    "FOODLINK.NS",
     "FOODSIN.NS",
     "FORCAS.NS",
     "FORCEMOT.NS",
@@ -2985,6 +2986,7 @@
     "SHREEOSFM.NS",
     "SHREEPUSHK.NS",
     "SHREERAMA.NS",
+    "SHREESIDHI.NS",
     "SHRENIK.NS",
     "SHREYANIND.NS",
     "SHRIAHIMSA.NS",
@@ -3639,11 +3641,11 @@
     "ZYDUSLIFE.NS",
     "ZYDUSWELL.NS"
   ],
-  "nse_universe_updated_at": "2026-12-01T17:53:38.710714",
+  "nse_universe_updated_at": "2026-12-02T23:08:38.181897",
   "nse_source_counts": {
-    "mainboard": 2640,
+    "mainboard": 2641,
     "sme": 582,
-    "unique_total": 3221,
+    "unique_total": 3223,
     "source": "NSE official equity masters"
   },
   "expired_signals": [
@@ -3913,14 +3915,10 @@
     "backtest_note": "Fixed rules; next-session entry; conservative stop-first; approximate 20 bps costs."
   },
   "ai_training_summary": {
-    "status": "INSUFFICIENT_CLASS_BALANCE",
-    "samples": 324,
+    "status": "INSUFFICIENT_HISTORY",
+    "samples": 0,
     "validation_auc": null,
-    "validation_samples": 60,
-    "fit_samples": 324,
-    "raw_samples": 324,
-    "purged_training_dates": 12,
-    "training_samples": 0
+    "validation_samples": 0
   },
   "paper_account": {
     "starting_cash": 100000.0,
@@ -4631,6 +4629,12 @@
       },
       {
         "date": "2026-12-01",
+        "equity": 100523.28,
+        "cash": 67938.48,
+        "open_positions": 3
+      },
+      {
+        "date": "2026-12-02",
         "equity": 100523.28,
         "cash": 67938.48,
         "open_positions": 3
