@@ -1,7 +1,7 @@
 {
   "version": "18.0",
   "created": "2026-08-08T17:11:37.419971",
-  "last_updated": "2026-12-08T12:13:05.917208",
+  "last_updated": "2026-12-09T13:22:04.043315",
   "total_picks": 52,
   "total_wins": 0,
   "total_losses": 0,
@@ -2250,6 +2250,7 @@
     "MONEYBOXX.NS",
     "MONEYVIEW.NS",
     "MONOLITH.NS",
+    "MONOMARK.NS",
     "MONOPHARMA.NS",
     "MONTECARLO.NS",
     "MONTEIL.NS",
@@ -3209,6 +3210,7 @@
     "SVPGLOB.NS",
     "SWANCORP.NS",
     "SWANDEF.NS",
+    "SWARA.NS",
     "SWARAJ.NS",
     "SWARAJENG.NS",
     "SWARNSAR.NS",
@@ -3644,11 +3646,11 @@
     "ZYDUSLIFE.NS",
     "ZYDUSWELL.NS"
   ],
-  "nse_universe_updated_at": "2026-12-08T12:11:03.538834",
+  "nse_universe_updated_at": "2026-12-09T13:20:24.364309",
   "nse_source_counts": {
-    "mainboard": 2642,
+    "mainboard": 2644,
     "sme": 584,
-    "unique_total": 3226,
+    "unique_total": 3228,
     "source": "NSE official equity masters"
   },
   "expired_signals": [
@@ -3919,11 +3921,11 @@
   },
   "ai_training_summary": {
     "status": "INSUFFICIENT_CLASS_BALANCE",
-    "samples": 426,
+    "samples": 451,
     "validation_auc": null,
-    "validation_samples": 153,
-    "fit_samples": 426,
-    "raw_samples": 426,
+    "validation_samples": 180,
+    "fit_samples": 451,
+    "raw_samples": 451,
     "purged_training_dates": 11,
     "training_samples": 0
   },
@@ -3971,10 +3973,10 @@
         "remaining_shares": 9,
         "initial_risk_amount": 481.90636010742037,
         "realized_pnl": -12.02881636010742,
-        "bars_held": 7,
+        "bars_held": 8,
         "target1_hit": false,
-        "last_price": 1332.300048828125,
-        "last_processed_date": "2026-12-08"
+        "last_price": 1332.199951171875,
+        "last_processed_date": "2026-12-09"
       },
       "BEML": {
         "ticker": "BEML",
@@ -4016,10 +4018,10 @@
         "remaining_shares": 2,
         "initial_risk_amount": 487.0119999999988,
         "realized_pnl": 345.9259238999996,
-        "bars_held": 7,
+        "bars_held": 8,
         "target1_hit": true,
-        "last_price": 2467.5,
-        "last_processed_date": "2026-12-08",
+        "last_price": 2443.89990234375,
+        "last_processed_date": "2026-12-09",
         "last_exit_price": 2505.4420499999997
       },
       "HAL": {
@@ -4066,10 +4068,10 @@
         "remaining_shares": 2,
         "initial_risk_amount": 416.27999999999884,
         "realized_pnl": -10.55054,
-        "bars_held": 6,
+        "bars_held": 7,
         "target1_hit": false,
-        "last_price": 5505.0,
-        "last_processed_date": "2026-12-08"
+        "last_price": 5438.0,
+        "last_processed_date": "2026-12-09"
       }
     },
     "pending_entries": [],
@@ -4662,6 +4664,12 @@
       {
         "date": "2026-12-08",
         "equity": 100880.05,
+        "cash": 72944.35,
+        "open_positions": 3
+      },
+      {
+        "date": "2026-12-09",
+        "equity": 100697.95,
         "cash": 72944.35,
         "open_positions": 3
       }
