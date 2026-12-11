@@ -1,7 +1,7 @@
 {
   "version": "18.0",
   "created": "2026-08-08T17:11:37.419971",
-  "last_updated": "2026-12-10T15:48:17.083218",
+  "last_updated": "2026-12-11T16:58:29.385735",
   "total_picks": 52,
   "total_wins": 0,
   "total_losses": 0,
@@ -901,7 +901,6 @@
     "BOMDYEING.NS",
     "BONDADA.NS",
     "BONFIG.NS",
-    "BONLON-RE.NS",
     "BONLON.NS",
     "BORANA.NS",
     "BOROLTD.NS",
@@ -1612,7 +1611,6 @@
     "HINDOILEXP.NS",
     "HINDPETRO.NS",
     "HINDUNILVR.NS",
-    "HINDWAREAP.NS",
     "HINDZINC.NS",
     "HIRECT.NS",
     "HISARMETAL.NS",
@@ -1743,6 +1741,7 @@
     "INSECTICID.NS",
     "INSPIRE.NS",
     "INSPIRISYS.NS",
+    "INTEGRIS.NS",
     "INTEGRITY.NS",
     "INTELLECT.NS",
     "INTENTECH.NS",
@@ -2896,6 +2895,7 @@
     "SBIFUNDS.NS",
     "SBILIFE.NS",
     "SBIN.NS",
+    "SBTAPES.NS",
     "SCANSTL.NS",
     "SCHAEFFLER.NS",
     "SCHAND.NS",
@@ -3038,6 +3038,7 @@
     "SINCLAIR.NS",
     "SINDHUTRAD.NS",
     "SINGERIND.NS",
+    "SINGLON.NS",
     "SINTERCOM.NS",
     "SIRCA.NS",
     "SIS.NS",
@@ -3196,7 +3197,6 @@
     "SURAKSHA.NS",
     "SURANASOL.NS",
     "SURANAT&P.NS",
-    "SURANI.NS",
     "SURYALA.NS",
     "SURYALAXMI.NS",
     "SURYAROSNI.NS",
@@ -3312,6 +3312,7 @@
     "THYROCARE.NS",
     "TI.NS",
     "TICL.NS",
+    "TIERAMET.NS",
     "TIGERLOGS.NS",
     "TIIL.NS",
     "TIINDIA.NS",
@@ -3331,6 +3332,7 @@
     "TITAGARH.NS",
     "TITAN.NS",
     "TMB.NS",
+    "TMCINDIA.NS",
     "TMCV.NS",
     "TMPV.NS",
     "TNPETRO.NS",
@@ -3354,6 +3356,7 @@
     "TRANSWIND.NS",
     "TRANSWORLD.NS",
     "TRAVELFOOD.NS",
+    "TRAVELPLUS.NS",
     "TREEHOUSE.NS",
     "TREJHARA.NS",
     "TREL.NS",
@@ -3647,11 +3650,11 @@
     "ZYDUSLIFE.NS",
     "ZYDUSWELL.NS"
   ],
-  "nse_universe_updated_at": "2026-12-10T15:45:44.303706",
+  "nse_universe_updated_at": "2026-12-11T16:56:22.534059",
   "nse_source_counts": {
-    "mainboard": 2646,
-    "sme": 583,
-    "unique_total": 3229,
+    "mainboard": 2648,
+    "sme": 584,
+    "unique_total": 3232,
     "source": "NSE official equity masters"
   },
   "expired_signals": [
@@ -3922,11 +3925,11 @@
   },
   "ai_training_summary": {
     "status": "INSUFFICIENT_CLASS_BALANCE",
-    "samples": 502,
+    "samples": 593,
     "validation_auc": null,
-    "validation_samples": 198,
-    "fit_samples": 502,
-    "raw_samples": 502,
+    "validation_samples": 233,
+    "fit_samples": 593,
+    "raw_samples": 593,
     "purged_training_dates": 11,
     "training_samples": 0
   },
@@ -3974,10 +3977,10 @@
         "remaining_shares": 9,
         "initial_risk_amount": 481.90636010742037,
         "realized_pnl": -12.02881636010742,
-        "bars_held": 9,
+        "bars_held": 10,
         "target1_hit": false,
-        "last_price": 1337.9000244140625,
-        "last_processed_date": "2026-12-10"
+        "last_price": 1329.199951171875,
+        "last_processed_date": "2026-12-11"
       },
       "BEML": {
         "ticker": "BEML",
@@ -4019,10 +4022,10 @@
         "remaining_shares": 2,
         "initial_risk_amount": 487.0119999999988,
         "realized_pnl": 345.9259238999996,
-        "bars_held": 9,
+        "bars_held": 10,
         "target1_hit": true,
-        "last_price": 2410.39990234375,
-        "last_processed_date": "2026-12-10",
+        "last_price": 2354.0,
+        "last_processed_date": "2026-12-11",
         "last_exit_price": 2505.4420499999997
       },
       "HAL": {
@@ -4069,10 +4072,10 @@
         "remaining_shares": 1,
         "initial_risk_amount": 416.27999999999884,
         "realized_pnl": 394.35205155000017,
-        "bars_held": 8,
+        "bars_held": 9,
         "target1_hit": true,
-        "last_price": 5475.0,
-        "last_processed_date": "2026-12-10",
+        "last_price": 5484.5,
+        "last_processed_date": "2026-12-11",
         "last_exit_price": 5685.858450000001
       }
     },
@@ -4678,6 +4681,12 @@
       {
         "date": "2026-12-10",
         "equity": 100961.42,
+        "cash": 78624.52,
+        "open_positions": 3
+      },
+      {
+        "date": "2026-12-11",
+        "equity": 100779.82,
         "cash": 78624.52,
         "open_positions": 3
       }
