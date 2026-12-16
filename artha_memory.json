@@ -1,7 +1,7 @@
 {
   "version": "18.0",
   "created": "2026-08-08T17:11:37.419971",
-  "last_updated": "2026-12-15T20:46:38.704032",
+  "last_updated": "2026-12-16T12:47:48.870694",
   "total_picks": 52,
   "total_wins": 0,
   "total_losses": 0,
@@ -475,6 +475,7 @@
     "ACI.NS",
     "ACL.NS",
     "ACMESOLAR.NS",
+    "ACOL.NS",
     "ACSTECH.NS",
     "ACTIVEINFR.NS",
     "ACUTAAS.NS",
@@ -647,6 +648,7 @@
     "ARCIIL.NS",
     "ARCIL.NS",
     "ARCL.NS",
+    "ARCOTECH.NS",
     "ARDEE.NS",
     "ARE&M.NS",
     "ARENTERP.NS",
@@ -1689,6 +1691,7 @@
     "IMPAL.NS",
     "IMPEXFERRO.NS",
     "INA.NS",
+    "INCRDFIN.NS",
     "INCREDIBLE.NS",
     "INDBANK.NS",
     "INDGN.NS",
@@ -3485,6 +3488,7 @@
     "VERA.NS",
     "VERANDA.NS",
     "VERITAAS.NS",
+    "VERITASFIN.NS",
     "VERTEXPLUS.NS",
     "VERTOZ.NS",
     "VESUVIUS.NS",
@@ -3655,11 +3659,11 @@
     "ZYDUSLIFE.NS",
     "ZYDUSWELL.NS"
   ],
-  "nse_universe_updated_at": "2026-12-15T20:44:57.525697",
+  "nse_universe_updated_at": "2026-12-16T12:45:07.023320",
   "nse_source_counts": {
-    "mainboard": 2651,
-    "sme": 586,
-    "unique_total": 3237,
+    "mainboard": 2654,
+    "sme": 587,
+    "unique_total": 3241,
     "source": "NSE official equity masters"
   },
   "expired_signals": [
@@ -3929,14 +3933,18 @@
     "backtest_note": "Fixed rules; next-session entry; conservative stop-first; approximate 20 bps costs."
   },
   "ai_training_summary": {
-    "status": "INSUFFICIENT_HISTORY",
-    "samples": 0,
+    "status": "INSUFFICIENT_CLASS_BALANCE",
+    "samples": 499,
     "validation_auc": null,
-    "validation_samples": 0
+    "validation_samples": 155,
+    "fit_samples": 499,
+    "raw_samples": 499,
+    "purged_training_dates": 11,
+    "training_samples": 0
   },
   "paper_account": {
     "starting_cash": 100000.0,
-    "cash": 83265.87,
+    "cash": 78461.64,
     "positions": {
       "ACE": {
         "ticker": "ACE",
@@ -3978,10 +3986,10 @@
         "remaining_shares": 9,
         "initial_risk_amount": 481.90636010742037,
         "realized_pnl": -12.02881636010742,
-        "bars_held": 11,
+        "bars_held": 13,
         "target1_hit": false,
-        "last_price": 1336.4000244140625,
-        "last_processed_date": "2026-12-14"
+        "last_price": 1321.800048828125,
+        "last_processed_date": "2026-12-16"
       },
       "HAL": {
         "ticker": "HAL",
@@ -4027,22 +4035,20 @@
         "remaining_shares": 1,
         "initial_risk_amount": 416.27999999999884,
         "realized_pnl": 394.35205155000017,
-        "bars_held": 10,
+        "bars_held": 12,
         "target1_hit": true,
-        "last_price": 5490.5,
-        "last_processed_date": "2026-12-14",
+        "last_price": 5485.0,
+        "last_processed_date": "2026-12-16",
         "last_exit_price": 5685.858450000001
-      }
-    },
-    "pending_entries": [
-      {
+      },
+      "AJAXENGG": {
         "ticker": "AJAXENGG",
         "signal_date": "2026-12-14",
         "reference_close": 652.65,
         "entry_trigger": null,
-        "stop": 621.71,
-        "target1": 714.53,
-        "target2": 745.47,
+        "stop": 653.2526,
+        "target1": 716.34,
+        "target2": 747.88,
         "rr1": 2.0000000000000036,
         "rr2": 3.0000000000000075,
         "strategy": "BREAKOUT",
@@ -4071,9 +4077,21 @@
           "Outperforming NIFTY 60D",
           "Outperforming None 60D"
         ],
-        "status": "QUEUED_NEXT_SESSION"
+        "status": "QUEUED_NEXT_SESSION",
+        "entry_price": 653.2526,
+        "entry_date": "2026-12-15",
+        "shares": 15,
+        "remaining_shares": 8,
+        "initial_risk_amount": 473.13863342285003,
+        "realized_pnl": 421.78926574657754,
+        "bars_held": 2,
+        "target1_hit": true,
+        "last_price": 675.5999755859375,
+        "last_processed_date": "2026-12-16",
+        "last_exit_price": 715.6236600000001
       }
-    ],
+    },
+    "pending_entries": [],
     "closed_trades": [
       {
         "ticker": "HINDOILEXP",
@@ -4745,6 +4763,12 @@
         "equity": 100783.97,
         "cash": 83265.87,
         "open_positions": 2
+      },
+      {
+        "date": "2026-12-16",
+        "equity": 101247.64,
+        "cash": 78461.64,
+        "open_positions": 3
       }
     ]
   }
