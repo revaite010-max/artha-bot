@@ -1,7 +1,7 @@
 {
   "version": "18.0",
   "created": "2026-08-08T17:11:37.419971",
-  "last_updated": "2026-12-16T12:47:48.870694",
+  "last_updated": "2026-12-17T07:39:38.397251",
   "total_picks": 52,
   "total_wins": 0,
   "total_losses": 0,
@@ -1345,6 +1345,7 @@
     "FELDVR.NS",
     "FELIX.NS",
     "FERMENTA.NS",
+    "FIBE.NS",
     "FIBERWEB.NS",
     "FIDEL.NS",
     "FIEMIND.NS",
@@ -1983,6 +1984,7 @@
     "KRISHCA.NS",
     "KRISHIVAL.NS",
     "KRISHNADEF.NS",
+    "KRISHNAGVK.NS",
     "KRITI.NS",
     "KRITIKA.NS",
     "KRITINUT.NS",
@@ -2010,6 +2012,7 @@
     "LAKPRE.NS",
     "LAKSHMIMIL.NS",
     "LAKSHYA.NS",
+    "LALBABA.NS",
     "LALITHAA.NS",
     "LALPATHLAB.NS",
     "LAMBODHARA.NS",
@@ -3239,7 +3242,6 @@
     "TAALTECH.NS",
     "TAC.NS",
     "TAINWALCHM.NS",
-    "TAJGVK.NS",
     "TAKE.NS",
     "TALBROAUTO.NS",
     "TAMBOLIIN.NS",
@@ -3585,6 +3587,7 @@
     "WANBURY.NS",
     "WATERBASE.NS",
     "WATRANA.NS",
+    "WCART-RE.NS",
     "WCIL.NS",
     "WEALTH.NS",
     "WEBELSOLAR.NS",
@@ -3659,11 +3662,11 @@
     "ZYDUSLIFE.NS",
     "ZYDUSWELL.NS"
   ],
-  "nse_universe_updated_at": "2026-12-16T12:45:07.023320",
+  "nse_universe_updated_at": "2026-12-17T07:37:53.308526",
   "nse_source_counts": {
-    "mainboard": 2654,
-    "sme": 587,
-    "unique_total": 3241,
+    "mainboard": 2656,
+    "sme": 588,
+    "unique_total": 3244,
     "source": "NSE official equity masters"
   },
   "expired_signals": [
@@ -3934,11 +3937,11 @@
   },
   "ai_training_summary": {
     "status": "INSUFFICIENT_CLASS_BALANCE",
-    "samples": 499,
+    "samples": 358,
     "validation_auc": null,
-    "validation_samples": 155,
-    "fit_samples": 499,
-    "raw_samples": 499,
+    "validation_samples": 93,
+    "fit_samples": 358,
+    "raw_samples": 358,
     "purged_training_dates": 11,
     "training_samples": 0
   },
@@ -4035,10 +4038,10 @@
         "remaining_shares": 1,
         "initial_risk_amount": 416.27999999999884,
         "realized_pnl": 394.35205155000017,
-        "bars_held": 12,
+        "bars_held": 13,
         "target1_hit": true,
-        "last_price": 5485.0,
-        "last_processed_date": "2026-12-16",
+        "last_price": 5422.0,
+        "last_processed_date": "2026-12-17",
         "last_exit_price": 5685.858450000001
       },
       "AJAXENGG": {
@@ -4767,6 +4770,12 @@
       {
         "date": "2026-12-16",
         "equity": 101247.64,
+        "cash": 78461.64,
+        "open_positions": 3
+      },
+      {
+        "date": "2026-12-17",
+        "equity": 101184.64,
         "cash": 78461.64,
         "open_positions": 3
       }
