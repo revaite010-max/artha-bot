@@ -1,7 +1,7 @@
 {
   "version": "18.0",
   "created": "2026-08-08T17:11:37.419971",
-  "last_updated": "2026-12-17T07:39:38.397251",
+  "last_updated": "2026-12-18T07:00:54.980546",
   "total_picks": 52,
   "total_wins": 0,
   "total_losses": 0,
@@ -720,6 +720,7 @@
     "ATLANTAELE.NS",
     "ATLASCYCLE.NS",
     "ATMASTCO.NS",
+    "ATOMBERG.NS",
     "ATUL.NS",
     "ATULAUTO.NS",
     "AUBANK.NS",
@@ -2625,6 +2626,7 @@
     "PRIMO.NS",
     "PRINCEPIPE.NS",
     "PRIORITY.NS",
+    "PRISMOYO.NS",
     "PRISMX.NS",
     "PRITI.NS",
     "PRITIKA.NS",
@@ -3662,11 +3664,11 @@
     "ZYDUSLIFE.NS",
     "ZYDUSWELL.NS"
   ],
-  "nse_universe_updated_at": "2026-12-17T07:37:53.308526",
+  "nse_universe_updated_at": "2026-12-18T06:58:53.080231",
   "nse_source_counts": {
-    "mainboard": 2656,
+    "mainboard": 2658,
     "sme": 588,
-    "unique_total": 3244,
+    "unique_total": 3246,
     "source": "NSE official equity masters"
   },
   "expired_signals": [
@@ -3937,11 +3939,11 @@
   },
   "ai_training_summary": {
     "status": "INSUFFICIENT_CLASS_BALANCE",
-    "samples": 358,
+    "samples": 296,
     "validation_auc": null,
-    "validation_samples": 93,
-    "fit_samples": 358,
-    "raw_samples": 358,
+    "validation_samples": 78,
+    "fit_samples": 296,
+    "raw_samples": 296,
     "purged_training_dates": 11,
     "training_samples": 0
   },
@@ -3989,10 +3991,10 @@
         "remaining_shares": 9,
         "initial_risk_amount": 481.90636010742037,
         "realized_pnl": -12.02881636010742,
-        "bars_held": 13,
+        "bars_held": 15,
         "target1_hit": false,
-        "last_price": 1321.800048828125,
-        "last_processed_date": "2026-12-16"
+        "last_price": 1391.800048828125,
+        "last_processed_date": "2026-12-18"
       },
       "HAL": {
         "ticker": "HAL",
@@ -4038,10 +4040,10 @@
         "remaining_shares": 1,
         "initial_risk_amount": 416.27999999999884,
         "realized_pnl": 394.35205155000017,
-        "bars_held": 13,
+        "bars_held": 14,
         "target1_hit": true,
-        "last_price": 5422.0,
-        "last_processed_date": "2026-12-17",
+        "last_price": 5462.0,
+        "last_processed_date": "2026-12-18",
         "last_exit_price": 5685.858450000001
       },
       "AJAXENGG": {
@@ -4776,6 +4778,12 @@
       {
         "date": "2026-12-17",
         "equity": 101184.64,
+        "cash": 78461.64,
+        "open_positions": 3
+      },
+      {
+        "date": "2026-12-18",
+        "equity": 101854.64,
         "cash": 78461.64,
         "open_positions": 3
       }
