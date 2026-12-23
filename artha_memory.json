@@ -1,7 +1,7 @@
 {
   "version": "18.0",
   "created": "2026-08-08T17:11:37.419971",
-  "last_updated": "2026-12-22T07:50:45.678939",
+  "last_updated": "2026-12-23T07:43:38.687553",
   "total_picks": 52,
   "total_wins": 0,
   "total_losses": 0,
@@ -3042,6 +3042,7 @@
     "SILINV.NS",
     "SILKFLEX.NS",
     "SILKY.NS",
+    "SILLVERTON.NS",
     "SILVERTUC.NS",
     "SIMBHALS.NS",
     "SIMCA.NS",
@@ -3218,6 +3219,7 @@
     "SUVIDHAA.NS",
     "SUYOG.NS",
     "SUZLON.NS",
+    "SVATANTRA.NS",
     "SVGLOBAL.NS",
     "SVLL.NS",
     "SVPGLOB.NS",
@@ -3665,11 +3667,11 @@
     "ZYDUSLIFE.NS",
     "ZYDUSWELL.NS"
   ],
-  "nse_universe_updated_at": "2026-12-22T07:48:01.159885",
+  "nse_universe_updated_at": "2026-12-23T07:40:28.819155",
   "nse_source_counts": {
-    "mainboard": 2657,
+    "mainboard": 2659,
     "sme": 590,
-    "unique_total": 3247,
+    "unique_total": 3249,
     "source": "NSE official equity masters"
   },
   "expired_signals": [
@@ -3940,11 +3942,11 @@
   },
   "ai_training_summary": {
     "status": "INSUFFICIENT_CLASS_BALANCE",
-    "samples": 334,
+    "samples": 303,
     "validation_auc": null,
-    "validation_samples": 69,
-    "fit_samples": 334,
-    "raw_samples": 334,
+    "validation_samples": 68,
+    "fit_samples": 303,
+    "raw_samples": 303,
     "purged_training_dates": 11,
     "training_samples": 0
   },
@@ -3998,42 +4000,7 @@
         "last_processed_date": "2026-12-22"
       }
     },
-    "pending_entries": [
-      {
-        "ticker": "JSWHL",
-        "signal_date": "2026-12-21",
-        "reference_close": 12174.0,
-        "entry_trigger": null,
-        "stop": 11634.85,
-        "target1": 12982.72,
-        "target2": 13521.88,
-        "rr1": 1.4999907261430028,
-        "rr2": 2.5000092738569974,
-        "strategy": "PRICE_ACTION",
-        "rule_score": 100,
-        "ai_score": null,
-        "ai_features": {
-          "rsi14": 64.05001736714138,
-          "volume_ratio": 12.766227148226001,
-          "close_location": 0.9295695919508105,
-          "resistance_distance_pct": 3.5820641538330644,
-          "ema50_distance_pct": 10.360382006618618,
-          "ema200_distance_pct": -3.7704093974134545,
-          "momentum20_pct": 14.51415671150409,
-          "relative_strength60_pct": -1.1419478113181114,
-          "sector_relative_strength60_pct": -1.1419478113181114,
-          "atr_pct": 2.7728883569198994,
-          "log_turnover": 5.226319099093839
-        },
-        "signals": [
-          "20-session resistance breakout",
-          "Support bounce / higher close",
-          "Strong close near candle high",
-          "Above-average volume"
-        ],
-        "status": "QUEUED_NEXT_SESSION"
-      }
-    ],
+    "pending_entries": [],
     "closed_trades": [
       {
         "ticker": "HINDOILEXP",
@@ -4776,6 +4743,40 @@
           "Outperforming None 60D"
         ],
         "status": "REJECTED_GAP_RISK"
+      },
+      {
+        "ticker": "JSWHL",
+        "signal_date": "2026-12-21",
+        "reference_close": 12174.0,
+        "entry_trigger": null,
+        "stop": 11634.85,
+        "target1": 12982.72,
+        "target2": 13521.88,
+        "rr1": 1.4999907261430028,
+        "rr2": 2.5000092738569974,
+        "strategy": "PRICE_ACTION",
+        "rule_score": 100,
+        "ai_score": null,
+        "ai_features": {
+          "rsi14": 64.05001736714138,
+          "volume_ratio": 12.766227148226001,
+          "close_location": 0.9295695919508105,
+          "resistance_distance_pct": 3.5820641538330644,
+          "ema50_distance_pct": 10.360382006618618,
+          "ema200_distance_pct": -3.7704093974134545,
+          "momentum20_pct": 14.51415671150409,
+          "relative_strength60_pct": -1.1419478113181114,
+          "sector_relative_strength60_pct": -1.1419478113181114,
+          "atr_pct": 2.7728883569198994,
+          "log_turnover": 5.226319099093839
+        },
+        "signals": [
+          "20-session resistance breakout",
+          "Support bounce / higher close",
+          "Strong close near candle high",
+          "Above-average volume"
+        ],
+        "status": "REJECTED_ENTRY_GAP"
       }
     ],
     "equity_history": [
@@ -4925,6 +4926,12 @@
       },
       {
         "date": "2026-12-22",
+        "equity": 101041.41,
+        "cash": 88303.41,
+        "open_positions": 1
+      },
+      {
+        "date": "2026-12-23",
         "equity": 101041.41,
         "cash": 88303.41,
         "open_positions": 1
