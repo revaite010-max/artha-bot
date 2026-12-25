@@ -1,7 +1,7 @@
 {
   "version": "18.0",
   "created": "2026-08-08T17:11:37.419971",
-  "last_updated": "2026-12-24T07:45:55.844454",
+  "last_updated": "2026-12-25T07:58:03.458920",
   "total_picks": 52,
   "total_wins": 0,
   "total_losses": 0,
@@ -3672,7 +3672,7 @@
     "ZYDUSLIFE.NS",
     "ZYDUSWELL.NS"
   ],
-  "nse_universe_updated_at": "2026-12-24T07:44:16.857620",
+  "nse_universe_updated_at": "2026-12-25T07:56:27.049224",
   "nse_source_counts": {
     "mainboard": 2663,
     "sme": 591,
@@ -3947,11 +3947,11 @@
   },
   "ai_training_summary": {
     "status": "INSUFFICIENT_CLASS_BALANCE",
-    "samples": 454,
+    "samples": 355,
     "validation_auc": null,
-    "validation_samples": 91,
-    "fit_samples": 454,
-    "raw_samples": 454,
+    "validation_samples": 51,
+    "fit_samples": 355,
+    "raw_samples": 355,
     "purged_training_dates": 11,
     "training_samples": 0
   },
@@ -4001,7 +4001,7 @@
         "realized_pnl": -12.772759999999998,
         "bars_held": 3,
         "target1_hit": false,
-        "last_price": 1169.9000244140625,
+        "last_price": 1176.0,
         "last_processed_date": "2026-12-24"
       }
     },
@@ -4944,6 +4944,12 @@
       {
         "date": "2026-12-24",
         "equity": 101172.31,
+        "cash": 88303.41,
+        "open_positions": 1
+      },
+      {
+        "date": "2026-12-25",
+        "equity": 101239.41,
         "cash": 88303.41,
         "open_positions": 1
       }
