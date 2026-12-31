@@ -1,7 +1,7 @@
 {
   "version": "18.0",
   "created": "2026-08-08T17:11:37.419971",
-  "last_updated": "2026-12-30T08:22:11.384010",
+  "last_updated": "2026-12-31T08:26:22.390470",
   "total_picks": 52,
   "total_wins": 0,
   "total_losses": 0,
@@ -3356,6 +3356,7 @@
     "TIRUPATIFL.NS",
     "TITAGARH.NS",
     "TITAN.NS",
+    "TITANSEC.NS",
     "TMB.NS",
     "TMCINDIA.NS",
     "TMCV.NS",
@@ -3679,11 +3680,11 @@
     "ZYDUSLIFE.NS",
     "ZYDUSWELL.NS"
   ],
-  "nse_universe_updated_at": "2026-12-30T08:20:22.627601",
+  "nse_universe_updated_at": "2026-12-31T08:23:41.915385",
   "nse_source_counts": {
-    "mainboard": 2669,
+    "mainboard": 2670,
     "sme": 592,
-    "unique_total": 3261,
+    "unique_total": 3262,
     "source": "NSE official equity masters"
   },
   "expired_signals": [
@@ -3954,64 +3955,18 @@
   },
   "ai_training_summary": {
     "status": "INSUFFICIENT_CLASS_BALANCE",
-    "samples": 447,
+    "samples": 319,
     "validation_auc": null,
-    "validation_samples": 82,
-    "fit_samples": 447,
-    "raw_samples": 447,
+    "validation_samples": 71,
+    "fit_samples": 319,
+    "raw_samples": 319,
     "purged_training_dates": 11,
     "training_samples": 0
   },
   "paper_account": {
     "starting_cash": 100000.0,
-    "cash": 88303.41,
-    "positions": {
-      "APLLTD": {
-        "ticker": "APLLTD",
-        "signal_date": "2026-12-21",
-        "reference_close": 1174.8,
-        "entry_trigger": null,
-        "stop": 1119.01,
-        "target1": 1224.39,
-        "target2": 1266.54,
-        "rr1": 1.5000896217960227,
-        "rr2": 2.5000896217960227,
-        "strategy": "PRICE_ACTION",
-        "rule_score": 97,
-        "ai_score": null,
-        "ai_features": {
-          "rsi14": 73.75593762538318,
-          "volume_ratio": 2.4649240063409033,
-          "close_location": 0.9552855009105661,
-          "resistance_distance_pct": 3.707626958830801,
-          "ema50_distance_pct": 19.42045282296776,
-          "ema200_distance_pct": 36.19006373822919,
-          "momentum20_pct": 12.85845659587812,
-          "relative_strength60_pct": 30.177881634590698,
-          "sector_relative_strength60_pct": 30.177881634590698,
-          "atr_pct": 3.353762425792739,
-          "log_turnover": 6.37310265324397
-        },
-        "signals": [
-          "20-session resistance breakout",
-          "Strong close near candle high",
-          "Above-average volume",
-          "Outperforming NIFTY 60D",
-          "Outperforming None 60D"
-        ],
-        "status": "QUEUED_NEXT_SESSION",
-        "entry_price": 1161.16,
-        "entry_date": "2026-12-22",
-        "shares": 11,
-        "remaining_shares": 11,
-        "initial_risk_amount": 463.6499999999985,
-        "realized_pnl": -12.772759999999998,
-        "bars_held": 6,
-        "target1_hit": false,
-        "last_price": 1139.699951171875,
-        "last_processed_date": "2026-12-30"
-      }
-    },
+    "cash": 100587.91,
+    "positions": {},
     "pending_entries": [],
     "closed_trades": [
       {
@@ -4718,6 +4673,56 @@
         "exit_date": "2026-12-17",
         "net_pnl": 411.34,
         "r_multiple": 0.869
+      },
+      {
+        "ticker": "APLLTD",
+        "signal_date": "2026-12-21",
+        "reference_close": 1174.8,
+        "entry_trigger": null,
+        "stop": 1119.01,
+        "target1": 1224.39,
+        "target2": 1266.54,
+        "rr1": 1.5000896217960227,
+        "rr2": 2.5000896217960227,
+        "strategy": "PRICE_ACTION",
+        "rule_score": 97,
+        "ai_score": null,
+        "ai_features": {
+          "rsi14": 73.75593762538318,
+          "volume_ratio": 2.4649240063409033,
+          "close_location": 0.9552855009105661,
+          "resistance_distance_pct": 3.707626958830801,
+          "ema50_distance_pct": 19.42045282296776,
+          "ema200_distance_pct": 36.19006373822919,
+          "momentum20_pct": 12.85845659587812,
+          "relative_strength60_pct": 30.177881634590698,
+          "sector_relative_strength60_pct": 30.177881634590698,
+          "atr_pct": 3.353762425792739,
+          "log_turnover": 6.37310265324397
+        },
+        "signals": [
+          "20-session resistance breakout",
+          "Strong close near candle high",
+          "Above-average volume",
+          "Outperforming NIFTY 60D",
+          "Outperforming None 60D"
+        ],
+        "status": "QUEUED_NEXT_SESSION",
+        "entry_price": 1161.16,
+        "entry_date": "2026-12-22",
+        "shares": 11,
+        "remaining_shares": 0,
+        "initial_risk_amount": 463.6499999999985,
+        "realized_pnl": -501.0286708899998,
+        "bars_held": 7,
+        "target1_hit": false,
+        "last_price": 1128.9000244140625,
+        "last_processed_date": "2026-12-31",
+        "last_exit_price": 1117.89099,
+        "outcome": "STOP",
+        "exit_date": "2026-12-31",
+        "net_pnl": -501.03,
+        "r_multiple": -1.081
       }
     ],
     "rejected_entries": [
@@ -4977,6 +4982,12 @@
         "equity": 100840.11,
         "cash": 88303.41,
         "open_positions": 1
+      },
+      {
+        "date": "2026-12-31",
+        "equity": 100587.91,
+        "cash": 100587.91,
+        "open_positions": 0
       }
     ]
   }
