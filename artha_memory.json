@@ -1,7 +1,7 @@
 {
   "version": "18.0",
   "created": "2026-08-08T17:11:37.419971",
-  "last_updated": "2026-12-31T08:26:22.390470",
+  "last_updated": "2027-01-01T08:48:24.897075",
   "total_picks": 52,
   "total_wins": 0,
   "total_losses": 0,
@@ -944,7 +944,6 @@
     "C2C.NS",
     "CADSYS.NS",
     "CALSOFT.NS",
-    "CAMLIN-RE1.NS",
     "CAMLINFINE.NS",
     "CAMPUS.NS",
     "CAMS.NS",
@@ -3680,11 +3679,11 @@
     "ZYDUSLIFE.NS",
     "ZYDUSWELL.NS"
   ],
-  "nse_universe_updated_at": "2026-12-31T08:23:41.915385",
+  "nse_universe_updated_at": "2027-01-01T08:46:29.511829",
   "nse_source_counts": {
-    "mainboard": 2670,
+    "mainboard": 2669,
     "sme": 592,
-    "unique_total": 3262,
+    "unique_total": 3261,
     "source": "NSE official equity masters"
   },
   "expired_signals": [
@@ -3955,11 +3954,11 @@
   },
   "ai_training_summary": {
     "status": "INSUFFICIENT_CLASS_BALANCE",
-    "samples": 319,
+    "samples": 772,
     "validation_auc": null,
-    "validation_samples": 71,
-    "fit_samples": 319,
-    "raw_samples": 319,
+    "validation_samples": 163,
+    "fit_samples": 772,
+    "raw_samples": 772,
     "purged_training_dates": 11,
     "training_samples": 0
   },
@@ -4985,6 +4984,12 @@
       },
       {
         "date": "2026-12-31",
+        "equity": 100587.91,
+        "cash": 100587.91,
+        "open_positions": 0
+      },
+      {
+        "date": "2027-01-01",
         "equity": 100587.91,
         "cash": 100587.91,
         "open_positions": 0
